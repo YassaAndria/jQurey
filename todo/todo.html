@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8" />
+    <title>task management</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="https://code.jquery.com/ui/1.13.2/themes/base/jquery-ui.css">
+    <script src="jq-3-7-1.js"></script>
+    <script src="https://code.jquery.com/ui/1.13.2/jquery-ui.js"></script>
+    <script src="script.js"></script>
+</head>
+<body>
+    <div id="app-wrapper">
+        <h2>TODO</h2>
+        
+        <div class="stats-box">
+            <span>Total: <span id="totalTasks">0</span></span> | 
+            <span>Active: <span id="activeTasks">0</span></span> | 
+            <span>Completed: <span id="completedTasks">0</span></span>
+        </div>
+
+        <div class="controls">
+            <input type="text" id="taskInput" placeholder="Enter a new task..." />
+            <button id="addBtn">Add Task</button>
+        </div>
+
+        <div class="controls">
+            <input type="text" id="searchInput" placeholder="Search tasks..." />
+        </div>
+
+        <div class="filters">
+            <button class="filter-btn" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="active">Active</button>
+            <button class="filter-btn" data-filter="completed">Completed</button>
+        </div>
+
+        <ul id="taskList"></ul>
+    </div>
+</body>
+</html>

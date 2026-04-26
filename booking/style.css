@@ -1,0 +1,90 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #2d1b00 0%, #8b4513 100%);
+    display: flex;
+    justify-content: center;
+    padding: 40px;
+    min-height: 100vh;
+}
+
+#booking-container {
+    background: #fef5e7;
+    width: 450px;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.2);
+    border: 2px solid #d4a574;
+}
+
+h2 { text-align: center; color: #8b4513; font-size: 28px; text-shadow: 1px 1px 2px rgba(0,0,0,0.1); }
+
+.stats-panel {
+    background: #ffefd5;
+    padding: 15px;
+    border-radius: 10px;
+    text-align: center;
+    margin-bottom: 20px;
+    border: 2px solid #cd853f;
+    font-weight: bold;
+    color: #654321;
+}
+
+.filters {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 20px;
+}
+
+.filter-btn {
+    flex: 1;
+    padding: 10px;
+    border: 2px solid #d4a574;
+    background: #fff8f0;
+    cursor: pointer;
+    transition: 0.3s;
+    font-weight: 500;
+    color: #8b4513;
+}
+
+.filter-btn.active {
+    background: #ff8c42;
+    color: white;
+    border-color: #ff8c42;
+    box-shadow: 0 4px 8px rgba(255, 140, 66, 0.3);
+}
+
+.slot {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px;
+    margin-bottom: 10px;
+    border-radius: 8px;
+    border-left: 6px solid #6b8e23;
+    background: #f5fde4;
+    transition: all 0.3s ease;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+}
+
+.slot.booked {
+    border-left-color: #8b0000;
+    background: #ffe4e1;
+}
+
+.slot.booked .status-label { color: #8b0000; font-weight: bold; }
+.slot.available .status-label { color: #6b8e23; font-weight: bold; }
+
+button.book-btn, button.cancel-btn {
+    padding: 8px 16px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.2);
+}
+
+.book-btn { background: #ff8c42; color: white; }
+.book-btn:hover { background: #ff7722; transform: translateY(-2px); box-shadow: 0 4px 8px rgba(255, 140, 66, 0.4); }
+.cancel-btn { background: #8b0000; color: white; }
+.cancel-btn:hover { background: #650000; transform: translateY(-2px); box-shadow: 0 4px 8px rgba(139, 0, 0, 0.4); }
